@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Iniciar Sesión — CRC Transporte y Logística S.A.S.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  
+</head>
+<body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased">
+  <main class="auth-page min-h-screen flex flex-col items-center justify-center px-6 py-12">
+    <div class="w-full max-w-md flex flex-col items-center gap-6">
+
+      <!-- Logo Container -->
+      <a href="index.html" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-5 py-3 shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <img src="assets/crc-logo.png" alt="CRC Transporte y Logística S.A.S." class="h-12 w-auto object-contain">
+      </a>
+
+      <!-- Header Text -->
+      <div class="text-center flex flex-col gap-1.5">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Bienvenido de nuevo</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Inicie sesión en CRC Transporte y Logística S.A.S.</p>
+      </div>
+
+      <!-- Auth Card -->
+      <section aria-label="Formulario de inicio de sesión" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-7 shadow-sm flex flex-col gap-5">
+
+        <!-- Demo Admin Access -->
+        <div class="flex flex-col items-center gap-2">
+          <a href="dashboard.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 rounded bg-verde-principal text-on-success-green px-5 py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-verde-claro focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-principal focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-lg">Entrar como Demo</span>
+          </a>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+            Acceso total como Administrador para explorar todos los módulos
+          </p>
+        </div>
+
+        <!-- Google SSO -->
+        <button type="button" id="demo-login" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"></path>
+            <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"></path>
+            <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"></path>
+            <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"></path>
+          </svg>
+          <span data-design-text-token="label-lg">Continuar con Google</span>
+        </button>
+
+        <!-- Divider -->
+        <div class="relative flex items-center justify-center">
+          <div class="w-full border-t border-light-outline-variant"></div>
+          <span data-design-text-token="body-sm" class="bg-light-surface-container-lowest px-3 font-body text-body-sm text-light-on-surface-variant absolute">o</span>
+        </div>
+
+        <!-- Email & Password Form -->
+        <form id="login-form" class="flex flex-col gap-4">
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Correo electrónico</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">mail</span>
+              <input type="email" required placeholder="usted@crclogistica.com" inputmode="email" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </div>
+          </label>
+
+          <div class="flex flex-col gap-1.5 w-full">
+            <div class="flex items-center justify-between gap-2">
+              <label for="login-password" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Contraseña</label>
+              <a href="password-reset.html" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary hover:underline">¿Olvidó su contraseña?</a>
+            </div>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">lock</span>
+              <input id="login-password" type="password" required autocomplete="current-password" placeholder="••••••••" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-10 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <button type="button" id="toggle-password" aria-label="Mostrar contraseña" class="absolute right-2.5 inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+                <span class="material-symbols-outlined text-[18px]" id="toggle-password-icon" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-1 w-full inline-flex items-center justify-center gap-2 rounded bg-light-primary text-light-on-primary px-5 py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span data-design-text-token="label-lg">Iniciar sesión</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Back to landing (No account creation link; accounts are managed by Admin) -->
+      <a href="index.html" class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-primary hover:underline">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="body-sm">Volver al sitio principal</span>
+      </a>
+
+    </div>
+  </main>
+
+  
+
+
+  <script src="js/login.js"></script>
+</body></html>

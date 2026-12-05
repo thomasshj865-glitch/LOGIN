@@ -1,0 +1,195 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>CRC Transporte y Logística S.A.S. — Soluciones Logísticas Nacionales</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Site Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <img src="assets/crc-logo.png" alt="CRC Transporte y Logística S.A.S." class="h-12 w-auto object-contain rounded-sm">
+          <div class="hidden sm:flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary leading-tight">CRC Logística</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Transporte y Logística S.A.S.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8">
+          <a href="#servicios" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Servicios</span>
+          </a>
+          <a href="#operacion" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Operación</span>
+          </a>
+          <a href="#contacto" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contacto</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="login.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded bg-light-primary text-light-on-primary px-5 py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-azul-principal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg">Iniciar sesión</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start rounded-full bg-light-primary-tint text-light-on-primary-tint px-3.5 py-1.5">
+              <span class="w-2 h-2 rounded-full bg-verde-principal" aria-hidden="true"></span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Cobertura nacional certificada</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Transporte y logística de carga con control total
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Conectamos cadenas de suministro en todo el país con flota propia, monitoreo continuo y gestión administrativa centralizada para cada operación.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="login.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded bg-verde-principal text-on-success-green px-6 py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-verde-claro focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-principal focus-visible:ring-offset-2">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+                <span data-design-text-token="label-lg">Ingresar al portal</span>
+              </a>
+              <a href="#servicios" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-6 py-3 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg">Explorar servicios</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low shadow-sm">
+              <img src="assets/logistics-illustration.svg" alt="Flota de transporte de carga de CRC Transporte y Logística S.A.S. en carretera nacional" class="w-full h-80 lg:h-[420px] object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Operational Metrics Strip -->
+      <section id="operacion" class="bg-light-surface py-12 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Cumplimiento en ruta</span>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">99.4%</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Entregas verificadas dentro de la ventana pactada.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Cobertura territorial</span>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-azul-principal tabular-nums">32 Dptos.</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Rutas troncales y distribución regional continua.</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Trazabilidad operativa</span>
+            <p data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-tertiary tabular-nums">24 / 7</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Monitoreo satelital y control documental en línea.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="servicios" class="py-16 bg-light-surface">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col gap-10">
+          <div class="max-w-2xl flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+              Servicios diseñados para la continuidad logística
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Integramos transporte terrestre, distribución programada y administración segura de accesos en una sola plataforma corporativa.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-4">
+              <div class="w-11 h-11 rounded bg-light-primary-tint text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">local_shipping</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Carga Masiva Nacional</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Despachos directos puerta a puerta con vehículos de alta capacidad y seguimiento satelital permanente.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-4">
+              <div class="w-11 h-11 rounded bg-success-container text-on-success-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">route</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Distribución Programada</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Rutas urbanas e intermunicipales optimizadas para cumplir entregas recurrentes con máxima puntualidad.
+                </p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-4">
+              <div class="w-11 h-11 rounded bg-light-primary-tint text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[24px]" aria-hidden="true">admin_panel_settings</span>
+              </div>
+              <div class="flex flex-col gap-2">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Portal Administrativo</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Control centralizado de usuarios, roles operativos y permisos de menú administrados por el equipo interno.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Corporate CTA Banner -->
+      <section id="contacto" class="py-14 bg-light-primary text-light-on-primary">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2 max-w-xl">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary">
+              ¿Forma parte del equipo operativo o administrativo?
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary/90">
+              Acceda al sistema con las credenciales asignadas por el administrador de CRC Transporte y Logística S.A.S.
+            </p>
+          </div>
+          <a href="login.html" class="inline-flex items-center justify-center gap-2 rounded bg-verde-principal text-on-success-green px-6 py-3 font-body text-label-lg transition-colors duration-state-change hover:bg-verde-claro">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+            <span data-design-text-token="label-lg">Ir al inicio de sesión</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-8">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          © 2026 CRC Transporte y Logística S.A.S. Todos los derechos reservados.
+        </p>
+        <div class="flex items-center gap-6">
+          <a href="login.html" class="font-body text-body-sm text-light-primary hover:underline">Acceso corporativo</a>
+          <a href="password-reset.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Recuperar contraseña</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

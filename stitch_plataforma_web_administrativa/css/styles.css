@@ -1,0 +1,18 @@
+.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+
+[aria-label="Listado de usuarios"] table { min-width: 900px; }
+[aria-label="Listado de roles"] table { min-width: 760px; }
+[aria-label="Listado de menús por rol"] table { min-width: 720px; }
+[aria-label="Registros recientes y accesos rápidos"] table { min-width: 640px; }
+
+@media (max-height: 800px) {
+  .auth-page.min-h-screen {
+    justify-content: flex-start;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .auth-page.min-h-screen > div {
+    gap: 1rem;
+  }
+}

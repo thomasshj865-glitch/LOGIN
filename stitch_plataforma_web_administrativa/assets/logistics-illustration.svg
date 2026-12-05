@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Transporte de carga CRC</title>
+  <desc id="description">Ilustración de un camión de carga en una carretera entre montañas.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#dceeff"/>
+      <stop offset="1" stop-color="#f8fbff"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="1">
+      <stop offset="0" stop-color="#36485a"/>
+      <stop offset="1" stop-color="#526579"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="765" cy="112" r="44" fill="#ffd166"/>
+  <path d="M0 315 168 135l164 180 153-154 210 184 142-123 123 126v192H0Z" fill="#a9c5d5"/>
+  <path d="m0 357 182-157 165 166 171-128 200 156 143-132 99 84v194H0Z" fill="#6c9a83"/>
+  <path d="M0 450c191-77 378-73 557-17 172 54 290 49 403 4v103H0Z" fill="#739b71"/>
+  <path d="M378 540c50-93 111-158 184-215 63-50 135-85 227-110l111 325Z" fill="url(#road)"/>
+  <path d="M631 540c44-82 89-143 151-196 35-30 76-55 119-75" fill="none" stroke="#f4f1d0" stroke-dasharray="27 28" stroke-width="8"/>
+  <g transform="translate(205 274)">
+    <rect x="0" y="46" width="285" height="118" rx="8" fill="#1671b8"/>
+    <path d="M285 79h85l57 56v29H285Z" fill="#0d4f8c"/>
+    <path d="M307 91h51l39 39h-90Z" fill="#c9e6f4"/>
+    <rect x="24" y="68" width="237" height="75" rx="4" fill="#f8fbff"/>
+    <path d="M35 105h216" stroke="#d7e4eb" stroke-width="3"/>
+    <path d="M32 81h132" stroke="#1671b8" stroke-linecap="round" stroke-width="10"/>
+    <text x="34" y="127" fill="#0d4f8c" font-family="Arial, sans-serif" font-size="24" font-weight="700">CRC LOGÍSTICA</text>
+    <rect x="363" y="142" width="55" height="12" rx="5" fill="#ffd166"/>
+    <circle cx="90" cy="169" r="28" fill="#233342"/>
+    <circle cx="90" cy="169" r="12" fill="#dbe5ec"/>
+    <circle cx="342" cy="169" r="28" fill="#233342"/>
+    <circle cx="342" cy="169" r="12" fill="#dbe5ec"/>
+  </g>
+</svg>

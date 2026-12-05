@@ -1,0 +1,219 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>CRUD Menús por Rol — CRC Transporte y Logística S.A.S.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="js/tailwind-config.js"></script>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Shared Sidebar Shell -->
+    <aside class="w-full lg:w-64 shrink-0 bg-light-primary text-light-on-primary flex flex-col justify-between min-h-0 lg:min-h-screen">
+      <div class="p-5 flex flex-col gap-6">
+        <a href="index.html" class="flex items-center gap-3 pb-4 border-b border-light-on-primary/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary rounded">
+          <div class="bg-light-surface-container-lowest rounded px-2 py-1 shrink-0">
+            <img src="assets/crc-logo.png" alt="CRC Transporte y Logística S.A.S." class="h-8 w-auto object-contain">
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-primary leading-tight">CRC</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/80 truncate">Transporte y Logística</span>
+          </div>
+        </a>
+
+        <nav aria-label="Módulos del sistema" class="flex flex-col gap-1">
+          <a href="dashboard.html" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="users.html" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span>
+            <span data-design-text-token="label-lg">Empleados</span>
+          </a>
+          <a href="dashboard.html#asistencia" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">schedule</span>
+            <span data-design-text-token="label-lg">Asistencia</span>
+          </a>
+          <a href="dashboard.html#reportes" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assessment</span>
+            <span data-design-text-token="label-lg">Reportes</span>
+          </a>
+          <a href="dashboard.html#prenomina" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+            <span data-design-text-token="label-lg">Pre-Nómina</span>
+          </a>
+          <a href="dashboard.html#reclutamiento" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">work</span>
+            <span data-design-text-token="label-lg">Reclutamiento</span>
+          </a>
+          <div class="pt-2 pb-1 px-3.5">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-on-primary/60">Roles y Usuarios</span>
+          </div>
+          <a href="users.html" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-lg">Usuarios</span>
+          </a>
+          <a href="roles.html" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-lg">Roles</span>
+          </a>
+          <a href="menu-roles.html" aria-current="page" class="flex items-center gap-3 rounded px-3.5 py-2 bg-azul-principal text-light-on-primary font-body text-label-lg shadow-sm">
+            <span class="material-symbols-outlined text-[20px] text-verde-claro" aria-hidden="true">menu_open</span>
+            <span data-design-text-token="label-lg">Menús por Rol</span>
+          </a>
+          <a href="dashboard.html#perfil" class="flex items-center gap-3 rounded px-3.5 py-2 text-light-on-primary/85 hover:bg-azul-principal/60 hover:text-light-on-primary font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_circle</span>
+            <span data-design-text-token="label-lg">Perfil</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-5 border-t border-light-on-primary/15 flex flex-col gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-azul-principal text-light-on-primary flex items-center justify-center font-label text-label-md border border-light-on-primary/20">CM</div>
+          <div class="flex flex-col min-w-0">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-primary">Carlos Mendoza</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75">Administrador</span>
+          </div>
+        </div>
+        <a href="login.html" class="inline-flex items-center gap-2 rounded border border-light-on-primary/25 px-3 py-2 font-body text-body-sm text-light-on-primary/90 hover:bg-azul-principal/60 hover:text-light-on-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
+          <span data-design-text-token="body-sm">Cerrar sesión</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <h1 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Gestión de Menús por Rol (MENU_ROL)</h1>
+        </div>
+        <div class="flex items-center gap-3">
+          <span data-component-id="badge-justificado" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary-tint text-light-on-primary-tint px-3 py-1">
+            <span class="w-1.5 h-1.5 rounded-full bg-justificado" aria-hidden="true"></span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Sistema Activo</span>
+          </span>
+        </div>
+      </header>
+
+      <main class="flex-1 p-6 lg:p-8 flex flex-col gap-6 max-w-7xl w-full mx-auto">
+
+        <!-- Toolbar -->
+        <section aria-label="Filtros y acciones de menús por rol" class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-3 flex-1">
+            <div class="relative flex items-center w-full sm:w-72">
+              <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3.5 pointer-events-none">search</span>
+              <input id="search-menus" type="search" placeholder="Buscar por nombre de menú..." class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-3.5 py-2 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </div>
+
+            <select id="filter-role" aria-label="Filtrar por rol" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <option value="all">Todos los roles</option>
+              <option value="1">Administrador</option>
+              <option value="2">Coordinador Logístico</option>
+              <option value="3">Conductor</option>
+              <option value="4">Auditor</option>
+            </select>
+          </div>
+
+          <button id="btn-new-menu" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded bg-verde-principal text-on-success-green px-5 py-2.5 font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-verde-claro focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-verde-principal focus-visible:ring-offset-2">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">playlist_add</span>
+            <span data-design-text-token="label-lg">Nuevo menú por rol</span>
+          </button>
+        </section>
+
+        <!-- Menu_Rol CRUD Table -->
+        <section aria-label="Listado de menús por rol" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+          <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">ID_menu_rol</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Nombre del Menú</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Rol Asociado (ID_rol)</span></th>
+                  <th scope="col" class="px-4 py-3 text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Estado</span></th>
+                  <th scope="col" class="px-4 py-3 text-right text-light-on-surface-variant"><span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">Acciones</span></th>
+                </tr>
+              </thead>
+              <tbody id="menus-tbody" class="divide-y divide-light-outline-variant/60">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Create / Edit Menu_Rol Modal -->
+  <dialog id="menu-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="menu-modal-title" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface shadow-xl w-full max-w-lg p-0 backdrop:bg-light-on-surface/40">
+    <form id="menu-form" class="flex flex-col">
+      <header class="flex items-start justify-between gap-4 px-6 py-4 border-b border-light-outline-variant">
+        <div class="flex flex-col gap-0.5">
+          <h2 id="menu-modal-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nuevo menú por rol</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Campos de la tabla MENU_ROL: Nombre, Estado e ID_rol.</p>
+        </div>
+        <button type="button" id="close-menu-modal" aria-label="Cerrar diálogo" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="px-6 py-5 flex flex-col gap-4">
+        <input type="hidden" id="menu-id">
+
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Nombre del menú</span>
+          <input id="menu-nombre" type="text" required maxlength="50" placeholder="Ej. Gestión de Despachos" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Rol asociado (ID_rol)</span>
+          <select id="menu-rol" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <option value="1">1 — Administrador</option>
+            <option value="2">2 — Coordinador Logístico</option>
+            <option value="3">3 — Conductor</option>
+            <option value="4">4 — Auditor</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Estado (BOOLEAN)</span>
+          <select id="menu-estado" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            <option value="true">Activo</option>
+            <option value="false">Inactivo</option>
+          </select>
+        </label>
+      </div>
+
+      <footer class="flex items-center justify-end gap-3 px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low">
+        <button type="button" id="cancel-menu-modal" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-body text-label-lg hover:bg-light-surface-container">Cancelar</button>
+        <button type="submit" class="rounded bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-lg hover:bg-azul-principal">Guardar menú</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <!-- Delete Confirmation Modal -->
+  <dialog id="delete-menu-modal" role="alertdialog" data-component-id="modal-alert" data-component-type="modal" data-component-variant="alert" aria-labelledby="delete-menu-title" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface shadow-xl w-full max-w-md p-0 backdrop:bg-light-on-surface/40">
+    <header class="px-6 pt-6 pb-2">
+      <h2 id="delete-menu-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">¿Eliminar menú por rol?</h2>
+    </header>
+    <div class="px-6 pb-5">
+      <p id="delete-menu-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Esta acción eliminará la asignación de menú de forma permanente.</p>
+    </div>
+    <footer class="flex items-center justify-end gap-3 px-6 py-4 border-t border-light-outline-variant bg-light-surface-container-low">
+      <button type="button" id="cancel-delete-menu" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface px-4 py-2 font-body text-label-lg hover:bg-light-surface-container">Cancelar</button>
+      <button type="button" id="confirm-delete-menu" class="rounded bg-light-error text-light-on-error px-4 py-2 font-body text-label-lg hover:opacity-90">Eliminar menú</button>
+    </footer>
+  </dialog>
+
+  
+
+
+  <script src="js/menu-roles.js"></script>
+</body></html>
